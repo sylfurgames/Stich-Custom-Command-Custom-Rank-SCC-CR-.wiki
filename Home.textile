@@ -1,0 +1,15 @@
+EN
+
+Thank you for installing the **Stich-Custom Command + Custom Rank[SCC+CR]** package. If you use this package, please strictly follow the following rules. You can do the following》: ・Use this package as a reference to create your own packages.・To modify this package for personal use.・Copying parts of this package into other packages.・Distributing packages containing content copied from this package. (It must be clearly stated that they were copied from Stich-Custom Command + Custom Rank[SCC+CR]).・Changes to this package to ensure compatibility with other packages.・Apply this pack to a world or server resource pack.・When making videos with this package. 《You MAY NOT do the following》: ・Advertise this package as your own work. •Sell this package as your own work.
+
+RU
+
+Благодарим вас за установку пакета **Stich-Custom Command + Custom Rank[SCC+CR]**. 
+Если вы используете этот пакет, пожалуйста, строго соблюдайте следующие правила. 
+Вы можете сделать следующее》: ・Использовать этот пакет в качестве справочника для создания собственных пакетов.
+・Чтобы изменить этот пакет для личного использования.
+・Копирование частей этого пакета в другие пакеты.
+・Распространение пакетов, содержащих материалы, скопированные из этого пакета. (Необходимо четко указать, что они были скопированы с Stich-Custom Command + Custom Rank[SCC+CR]).
+・Изменение этого пакета для обеспечения совместимости с другими пакетами.
+・Применять этот пакет к пакету ресурсов мира или сервера.
+・Снимая видео, с этим пакетом. 《Вы НЕ МОЖЕТЕ делать следующее》: ・Рекламировать этот пакет как свою собственную работу. •Продавать этот пакет как собственную работу.
