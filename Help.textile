@@ -1,0 +1,6 @@
+1.Install the addon
+2.Load the addon into your world
+3.Enter the command **/function start**
+
+***
+And now enjoy the game with the addon Stich-Custom Command + Custom Rank[SCC+CR]
